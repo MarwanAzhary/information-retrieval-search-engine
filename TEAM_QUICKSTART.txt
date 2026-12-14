@@ -10,7 +10,7 @@ Indexing note (updated requirement):
   Boolean AND and Boolean AND NOT.
 
 
-CASE A - You are using Marwan's laptop / the prepared lab laptop
+CASE A - Using the prepared lab laptop
 ---------------------------------------------------------------
 Just double-click the .bat files. They set Java, Hadoop and Python paths automatically.
 
