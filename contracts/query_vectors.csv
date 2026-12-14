@@ -1,0 +1,5 @@
+query,length,weights...
+machine learning,0.425721,machine=0.7071,learning=0.7071
+data science,0.545341,data=0.2840,science=0.9588
+machine learning AND data science,0.691834,machine=0.4351,learning=0.4351,data=0.2239,science=0.7558
+machine learning AND NOT data science,0.425721,machine=0.7071,learning=0.7071

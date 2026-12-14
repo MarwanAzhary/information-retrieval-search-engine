@@ -1,0 +1,11 @@
+﻿PASS  positional index (27 terms)
+PASS  DF / IDF max diff 0.000040
+PASS  TF-IDF matrix max diff 0.000049
+PASS  document vector lengths max diff 0.000050
+PASS  normalized TF-IDF matrix max diff 0.000046
+PASS  query vector lengths max diff 0.00000046
+PASS  similarity scores max diff 0.000049
+PASS  rankings 
+PASS  phrase matches (start positions) 
+
+ALL CHECKS PASSED

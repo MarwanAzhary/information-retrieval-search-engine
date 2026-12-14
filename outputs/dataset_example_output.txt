@@ -1,0 +1,117 @@
+﻿Positional index built with: Apache Spark (local mode)
+
+Dataset: 3 documents, 23 tokens, 15 terms
+
+POSITIONAL INDEX (term -> doc: positions, 1-based)
+and          alpha: 7; beta: 3; gamma: 5
+balanced     alpha: 8; beta: 4
+clinical     gamma: 1
+daily        alpha: 5; beta: 1
+disease      gamma: 4
+exercise     alpha: 6; beta: 2
+health       alpha: 2; beta: 8
+heart        alpha: 1; beta: 7
+improves     alpha: 3
+nutrition    alpha: 9; beta: 5
+research     gamma: 2
+studies      gamma: 3
+support      beta: 6
+treatment    gamma: 6
+with         alpha: 4
+
+RAW TF
+Term              alpha     beta    gamma
+and                   1        1        1
+balanced              1        1        0
+clinical              0        0        1
+daily                 1        1        0
+disease               0        0        1
+exercise              1        1        0
+health                1        1        0
+heart                 1        1        0
+improves              1        0        0
+nutrition             1        1        0
+research              0        0        1
+studies               0        0        1
+support               0        1        0
+treatment             0        0        1
+with                  1        0        0
+
+WEIGHTED TF = 1 + log10(TF)
+Term              alpha     beta    gamma
+and              1.0000   1.0000   1.0000
+balanced         1.0000   1.0000        0
+clinical              0        0   1.0000
+daily            1.0000   1.0000        0
+disease               0        0   1.0000
+exercise         1.0000   1.0000        0
+health           1.0000   1.0000        0
+heart            1.0000   1.0000        0
+improves         1.0000        0        0
+nutrition        1.0000   1.0000        0
+research              0        0   1.0000
+studies               0        0   1.0000
+support               0   1.0000        0
+treatment             0        0   1.0000
+with             1.0000        0        0
+
+DF and IDF = log10(3/DF)
+Term            DF      IDF
+and              3   0.0000
+balanced         2   0.1761
+clinical         1   0.4771
+daily            2   0.1761
+disease          1   0.4771
+exercise         2   0.1761
+health           2   0.1761
+heart            2   0.1761
+improves         1   0.4771
+nutrition        2   0.1761
+research         1   0.4771
+studies          1   0.4771
+support          1   0.4771
+treatment        1   0.4771
+with             1   0.4771
+
+TF-IDF MATRIX
+Term              alpha     beta    gamma
+and                   0        0        0
+balanced         0.1761   0.1761        0
+clinical              0        0   0.4771
+daily            0.1761   0.1761        0
+disease               0        0   0.4771
+exercise         0.1761   0.1761        0
+health           0.1761   0.1761        0
+heart            0.1761   0.1761        0
+improves         0.4771        0        0
+nutrition        0.1761   0.1761        0
+research              0        0   0.4771
+studies               0        0   0.4771
+support               0   0.4771        0
+treatment             0        0   0.4771
+with             0.4771        0        0
+
+DOCUMENT VECTOR LENGTHS
+alpha0.8008
+beta 0.6432
+gamma1.0669
+
+NORMALIZED TF-IDF MATRIX
+Term              alpha     beta    gamma
+and                   0        0        0
+balanced         0.2199   0.2738        0
+clinical              0        0   0.4472
+daily            0.2199   0.2738        0
+disease               0        0   0.4472
+exercise         0.2199   0.2738        0
+health           0.2199   0.2738        0
+heart            0.2199   0.2738        0
+improves         0.5958        0        0
+nutrition        0.2199   0.2738        0
+research              0        0   0.4472
+studies               0        0   0.4472
+support               0   0.7418        0
+treatment             0        0   0.4472
+with             0.5958        0        0
+
+self-test (normalized column lengths): {'alpha': 1.0, 'beta': 1.0, 'gamma': 1.0}

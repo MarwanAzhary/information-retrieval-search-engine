@@ -1,0 +1,14 @@
+query,rank,doc,similarity
+machine learning,1,d1,1.0000
+machine learning,2,d5,0.3809
+machine learning,3,d10,0.3072
+machine learning,4,d2,0.2867
+machine learning,5,d7,0.2730
+data science,1,d5,0.3513
+data science,2,d3,0.3267
+data science,3,d8,0.2715
+machine learning AND data science,1,d5,0.5113
+machine learning AND NOT data science,1,d1,1.0000
+machine learning AND NOT data science,2,d10,0.3072
+machine learning AND NOT data science,3,d2,0.2867
+machine learning AND NOT data science,4,d7,0.2730
